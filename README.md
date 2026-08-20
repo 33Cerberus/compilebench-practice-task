@@ -14,6 +14,7 @@ A complete task package for testing whether an AI agent can statically build GNU
 | `task.md` | The instructions given to the agent. |
 | `verify.sh` | Automated pass/fail checker: confirms binaries exist, are statically linked (`ldd`), and run correctly. |
 | `reference-solution.sh` | Known-good solution path, documented step by step, proving the task is solvable and showing exactly how hard it is. |
+| `agent-run-log.md` | Blind validation run: Claude Code solving the task headless, with no access to the checker or reference solution, plus independent verification of its result. |
 
 ## The three bugs
 
