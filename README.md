@@ -33,7 +33,3 @@ docker run -it --rm --network none coreutils-legacy-task bash
 ```
 
 Then, from the host, copy `verify.sh` into the running container and run it to check the result.
-
----
-
-*This README was generated with the help of Claude.*
